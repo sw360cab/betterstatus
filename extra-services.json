@@ -1,0 +1,10 @@
+{
+  "services": [
+    {
+      "pronounceable_name": "My Service - Node 1 - TCP",
+      "url": "node-01.myservice.example.com",
+      "monitor_type": "tcp",
+      "port": "4321"
+    }
+  ]
+}
