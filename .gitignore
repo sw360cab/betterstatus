@@ -1,0 +1,12 @@
+# Binaries
+/main
+*.exe
+
+# Test output
+*.out
+coverage.txt
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
